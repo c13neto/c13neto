@@ -27,12 +27,14 @@
 
 ### About Me
 
-- Computer Science undergraduate at Federal University of Bahia (UFBA).
+- Computer Science undergraduate at **Federal University of Bahia (UFBA)**.
+- Member/Trainee at **LaSiD** (Distributed Systems Lab @ UFBA), developing data structures and systems in **C# / .NET**.
+- Active in **Competitive Programming** with **GRUPRO (UFBA)**, LeetCode, and Codeforces using C++14/17.
 - Front-End Web Development graduate from the **Ford Enter Program**.
-- AI Researcher focusing on intelligent automation, LLM workflows, and software agent architectures.
-- Hands-on experience in Linux system administration, Docker containerization, and infrastructure automation.
-- Full-stack ecosystem development: from relational database design to modern web applications.
-- Current focus: Microservices, CI/CD pipelines, distributed systems, and productivity workflows with Google Apps Script.
+- AI Researcher focused on local LLMs, RAG pipelines (`llama.cpp`, `ChromaDB`, `LangChain`), intelligent automation, and software agent architectures.
+- Hands-on experience in Linux system administration, Docker & Distrobox containerization, and infrastructure automation.
+- Building a computer from first principles through **Nand2Tetris** (`my-computer-fs`).
+- Current focus: Local AI/RAG systems, distributed systems, algorithms & data structures, computer architecture, and full-stack development.
 
 ---
 
@@ -54,8 +56,9 @@
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Infrastructure & Tools** | ![Linux](https://img.shields.io/badge/Linux-101010?style=flat-square&logo=linux&logoColor=FCC624) ![Docker](https://img.shields.io/badge/Docker-101010?style=flat-square&logo=docker&logoColor=0db7ed) ![Git](https://img.shields.io/badge/Git-101010?style=flat-square&logo=git&logoColor=F05033) ![GitHub](https://img.shields.io/badge/GitHub-101010?style=flat-square&logo=github&logoColor=white) |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-101010?style=flat-square&logo=python&logoColor=3776AB) ![C](https://img.shields.io/badge/C-101010?style=flat-square&logo=c&logoColor=00599C) ![C++](https://img.shields.io/badge/C%2B%2B-101010?style=flat-square&logo=cplusplus&logoColor=00599C) ![C#](https://img.shields.io/badge/C%23-101010?style=flat-square&logo=dotnet&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-101010?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-101010?style=flat-square&logo=typescript&logoColor=3178C6) |
+| **Infrastructure & Tools** | ![Linux](https://img.shields.io/badge/Linux-101010?style=flat-square&logo=linux&logoColor=FCC624) ![Docker](https://img.shields.io/badge/Docker-101010?style=flat-square&logo=docker&logoColor=0db7ed) ![Distrobox](https://img.shields.io/badge/Distrobox-101010?style=flat-square&logoColor=white) ![Git](https://img.shields.io/badge/Git-101010?style=flat-square&logo=git&logoColor=F05033) ![GitHub](https://img.shields.io/badge/GitHub-101010?style=flat-square&logo=github&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-101010?style=flat-square&logo=gnubash&logoColor=4EAA25) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-101010?style=flat-square&logo=python&logoColor=3776AB) ![C](https://img.shields.io/badge/C-101010?style=flat-square&logo=c&logoColor=00599C) ![C++](https://img.shields.io/badge/C%2B%2B-101010?style=flat-square&logo=cplusplus&logoColor=00599C) ![C#](https://img.shields.io/badge/C%23-101010?style=flat-square&logo=dotnet&logoColor=512BD4) ![.NET](https://img.shields.io/badge/.NET-101010?style=flat-square&logo=dotnet&logoColor=512BD4) ![JavaScript](https://img.shields.io/badge/JavaScript-101010?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-101010?style=flat-square&logo=typescript&logoColor=3178C6) ![HDL](https://img.shields.io/badge/HDL-101010?style=flat-square&logoColor=white) |
+| **AI & Data** | ![LangChain](https://img.shields.io/badge/LangChain-101010?style=flat-square&logo=langchain&logoColor=1C3C3C) ![ChromaDB](https://img.shields.io/badge/ChromaDB-101010?style=flat-square&logoColor=FF6446) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-101010?style=flat-square&logo=huggingface&logoColor=FFD21E) ![llama.cpp](https://img.shields.io/badge/llama.cpp-101010?style=flat-square&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-101010?style=flat-square&logo=numpy&logoColor=013243) |
 | **Frontend Web** | ![HTML5](https://img.shields.io/badge/HTML5-101010?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-101010?style=flat-square&logo=css&logoColor=1572B6) ![TailwindCSS](https://img.shields.io/badge/Tailwind-101010?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Vite](https://img.shields.io/badge/Vite-101010?style=flat-square&logo=vite&logoColor=646CFF) ![Astro](https://img.shields.io/badge/Astro-101010?style=flat-square&logo=astro&logoColor=FF5D01) ![Angular](https://img.shields.io/badge/Angular-101010?style=flat-square&logo=angular&logoColor=DD0031) |
 | **Backend & Database** | ![Node.js](https://img.shields.io/badge/Node.js-101010?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-101010?style=flat-square&logo=express&logoColor=FFFFFF) ![Supabase](https://img.shields.io/badge/Supabase-101010?style=flat-square&logo=supabase&logoColor=3ECF8E) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-101010?style=flat-square&logo=postgresql&logoColor=4169E1) ![Prisma](https://img.shields.io/badge/Prisma-101010?style=flat-square&logo=prisma&logoColor=2D3748) |
 | **Automation** | ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-101010?style=flat-square&logo=googleappsscript&logoColor=4285F4) |
@@ -65,14 +68,17 @@
 ### Featured Projects
 
 <div align="center">
-  <a href="https://github.com/c13neto/Meta-Gestao">
-    <img src="https://github-readme-stats-alpha-seven-81.vercel.app/api/pin/?username=c13neto&repo=Meta-Gestao&theme=gruvbox&cache_seconds=1800" alt="Meta-Gestao repository" />
+  <a href="https://github.com/c13neto/IAgricultor">
+    <img src="https://github-readme-stats-alpha-seven-81.vercel.app/api/pin/?username=c13neto&repo=IAgricultor&theme=gruvbox&cache_seconds=1800" alt="IAgricultor repository" />
   </a>
   <a href="https://github.com/c13neto/my-computer-fs">
     <img src="https://github-readme-stats-alpha-seven-81.vercel.app/api/pin/?username=c13neto&repo=my-computer-fs&theme=gruvbox&cache_seconds=1800" alt="my-computer-fs repository" />
   </a>
-  <a href="https://github.com/c13neto/IAgricultor">
-    <img src="https://github-readme-stats-alpha-seven-81.vercel.app/api/pin/?username=c13neto&repo=IAgricultor&theme=gruvbox&cache_seconds=1800" alt="IAgricultor repository" />
+  <a href="https://github.com/c13neto/grupro_adn">
+    <img src="https://github-readme-stats-alpha-seven-81.vercel.app/api/pin/?username=c13neto&repo=grupro_adn&theme=gruvbox&cache_seconds=1800" alt="grupro_adn repository" />
+  </a>
+  <a href="https://github.com/c13neto/Estudos">
+    <img src="https://github-readme-stats-alpha-seven-81.vercel.app/api/pin/?username=c13neto&repo=Estudos&theme=gruvbox&cache_seconds=1800" alt="Estudos repository" />
   </a>
 </div>
 
